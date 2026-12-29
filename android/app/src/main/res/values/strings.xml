@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Jungle Warrior: The Lost Kingdom</string>
+    <string name="title_activity_main">Jungle Warrior: The Lost Kingdom</string>
+    <string name="package_name">com.junglewarrior.lostkingdom</string>
+    <string name="custom_url_scheme">com.junglewarrior.lostkingdom</string>
+</resources>

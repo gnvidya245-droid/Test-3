@@ -1,0 +1,11 @@
+{
+  "name": "Battle Royale: Last Survivor",
+  "short_name": "Last Survivor",
+  "description": "3D mobile battle royale shooter with 50 combatants, parachute drops, shrinking zones, vehicles, and dynamic weather.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0d1216",
+  "theme_color": "#0d1216",
+  "icons": []
+}

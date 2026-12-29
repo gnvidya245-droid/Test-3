@@ -1,0 +1,6 @@
+{
+  "name": "Battle Royale: Last Survivor",
+  "description": "A 3D mobile third-person battle royale shooter featuring 50 players, parachute drops, a shrinking safe zone, vehicles, supply drops, 10 original operators, and dynamic weather.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

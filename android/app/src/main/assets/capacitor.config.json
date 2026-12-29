@@ -1,0 +1,20 @@
+{
+	"appId": "com.junglewarrior.lostkingdom",
+	"appName": "Jungle Warrior: The Lost Kingdom",
+	"webDir": "dist",
+	"bundledWebRuntime": false,
+	"backgroundColor": "#0b1511",
+	"android": {
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false,
+		"backgroundColor": "#0b1511"
+	},
+	"plugins": {
+		"StatusBar": {
+			"overlaysWebView": true,
+			"backgroundColor": "#0b1511",
+			"style": "DARK"
+		}
+	}
+}

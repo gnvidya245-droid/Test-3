@@ -1,0 +1,11 @@
+{
+  "name": "Jungle Warrior: The Lost Kingdom",
+  "short_name": "Jungle Warrior",
+  "description": "A 3D tropical jungle adventure game with ancient temples, waterfalls, wildlife, dynamic weather, and treasure missions.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b1511",
+  "theme_color": "#0b1511",
+  "icons": []
+}

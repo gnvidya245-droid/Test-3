@@ -1,0 +1,23 @@
+{
+  "appId": "com.lastsurvivor.battleroyale",
+  "appName": "Battle Royale: Last Survivor",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#0d1216",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false,
+    "backgroundColor": "#0d1216",
+    "buildOptions": {
+      "releaseType": "APK"
+    }
+  },
+  "plugins": {
+    "StatusBar": {
+      "overlaysWebView": true,
+      "backgroundColor": "#0d1216",
+      "style": "DARK"
+    }
+  }
+}
